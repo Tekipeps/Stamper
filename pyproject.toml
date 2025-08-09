@@ -1,0 +1,11 @@
+[project]
+name = "pdf-stamper"
+version = "0.1.0"
+description = "A Python tool to add stamp images to all pages of PDF files with configurable positioning and transparency"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pypdf>=5.9.0",
+    "pillow>=11.3.0",
+    "reportlab>=4.4.3",
+]
